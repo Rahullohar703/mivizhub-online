@@ -1,4 +1,5 @@
 import React from 'react';
+import { motion } from 'framer-motion';
 import Container from '../ui/Container';
 import Section from '../ui/Section';
 import { 
@@ -65,9 +66,14 @@ export default function GrowthProblem() {
               const isLast = idx === stages.length - 1;
 
               return (
-                <div 
+                <motion.div 
                   key={stage.title}
-                  className="rounded-2xl bg-[#11131a] border border-white/10 p-6 flex flex-col justify-between hover:border-white/20 transition-all shadow-lg relative group"
+                  initial={{ opacity: 0, y: 15 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ duration: 0.4, delay: idx * 0.1 }}
+                  whileHover={{ y: -4, transition: { duration: 0.2 } }}
+                  className="rounded-2xl bg-[#11131a] border border-white/10 p-6 flex flex-col justify-between hover:border-[#31c0de]/40 transition-all shadow-lg relative group cursor-default"
                 >
                   <div>
                     {/* Top Row: Step Number & Minimal Clean Icon */}
@@ -75,12 +81,12 @@ export default function GrowthProblem() {
                       <span className="text-xs font-bold text-gray-400 bg-white/5 px-2.5 py-1 rounded">
                         STEP {stage.step}
                       </span>
-                      <div className="w-9 h-9 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-[#31c0de]">
+                      <div className="w-9 h-9 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-[#31c0de] group-hover:scale-110 transition-transform">
                         <Icon className="w-4 h-4" />
                       </div>
                     </div>
 
-                    <h3 className="text-xl font-bold text-white mb-2 tracking-tight">
+                    <h3 className="text-xl font-bold text-white mb-2 tracking-tight group-hover:text-[#31c0de] transition-colors">
                       {stage.title}
                     </h3>
 
@@ -95,11 +101,11 @@ export default function GrowthProblem() {
 
                   {/* Flow Arrow for Desktop */}
                   {!isLast && (
-                    <div className="hidden lg:flex absolute -right-3 top-1/2 -translate-y-1/2 z-20 w-6 h-6 rounded-full bg-[#161822] border border-white/15 items-center justify-center text-gray-400">
+                    <div className="hidden lg:flex absolute -right-3 top-1/2 -translate-y-1/2 z-20 w-6 h-6 rounded-full bg-[#161822] border border-white/15 items-center justify-center text-gray-400 group-hover:text-[#31c0de] transition-colors">
                       <ArrowRight className="w-3 h-3" />
                     </div>
                   )}
-                </div>
+                </motion.div>
               );
             })}
           </div>
@@ -119,7 +125,14 @@ export default function GrowthProblem() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             
             {/* The Typical Broken Setup */}
-            <div className="rounded-3xl bg-[#130f12] border border-rose-500/25 p-7 sm:p-8 flex flex-col justify-between">
+            <motion.div 
+              initial={{ opacity: 0, x: -20 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5 }}
+              whileHover={{ y: -4 }}
+              className="rounded-3xl bg-[#130f12] border border-rose-500/25 p-7 sm:p-8 flex flex-col justify-between transition-all"
+            >
               <div>
                 <div className="flex items-center justify-between pb-4 mb-5 border-b border-rose-500/15">
                   <div className="flex items-center gap-2.5">
@@ -169,10 +182,17 @@ export default function GrowthProblem() {
               <div className="mt-6 pt-4 border-t border-rose-500/15 text-xs text-rose-300 font-semibold text-center">
                 Outcome: Monthly hosting bills with zero customer inquiries
               </div>
-            </div>
+            </motion.div>
 
             {/* The MivizHub Growth System */}
-            <div className="rounded-3xl bg-[#0f141a] border border-[#31c0de]/40 p-7 sm:p-8 flex flex-col justify-between shadow-xl">
+            <motion.div 
+              initial={{ opacity: 0, x: 20 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5 }}
+              whileHover={{ y: -4 }}
+              className="rounded-3xl bg-[#0f141a] border border-[#31c0de]/40 p-7 sm:p-8 flex flex-col justify-between shadow-xl transition-all"
+            >
               <div>
                 <div className="flex items-center justify-between pb-4 mb-5 border-b border-[#31c0de]/15">
                   <div className="flex items-center gap-2.5">
@@ -222,7 +242,7 @@ export default function GrowthProblem() {
               <div className="mt-6 pt-4 border-t border-[#31c0de]/15 text-xs text-[#31c0de] font-semibold text-center">
                 Outcome: Predictable weekly inbound phone calls and quote requests
               </div>
-            </div>
+            </motion.div>
 
           </div>
         </div>

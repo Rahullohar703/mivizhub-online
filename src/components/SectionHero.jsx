@@ -107,79 +107,112 @@ export default function SectionHero({ onOpenBooking }) {
           Built for businesses where projects, people, operations, and sales are complex.
         </p>
 
-        {/* Hero Interactive Visual Showcase: Mobile Optimized Flow with Real Emojis */}
+        {/* Hero Interactive Visual Showcase: High-End System Console */}
         <motion.div 
           initial={{ opacity: 0, y: 25 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.4 }}
-          className="w-full max-w-4xl mx-auto px-2"
+          className="w-full max-w-5xl mx-auto px-2"
         >
           <div className="relative group">
-            <div className="absolute -inset-1 rounded-3xl bg-gradient-to-r from-blue-600 via-indigo-600 to-cyan-500 opacity-20 blur-md group-hover:opacity-30 transition duration-500" />
+            {/* Ambient dynamic glow halo */}
+            <div className="absolute -inset-1 rounded-3xl bg-gradient-to-r from-blue-600 via-indigo-600 to-cyan-500 opacity-25 blur-lg group-hover:opacity-40 transition-all duration-500" />
             
-            <div className="relative bg-white border-2 border-slate-200/90 rounded-2xl sm:rounded-3xl p-5 sm:p-7 shadow-xl">
+            <div className="relative bg-white/95 backdrop-blur-xl border-2 border-slate-200/90 rounded-2xl sm:rounded-3xl p-5 sm:p-7 shadow-2xl">
+              
+              {/* Console Header Bar */}
+              <div className="flex items-center justify-between pb-3.5 mb-4 border-b border-slate-100 text-xs text-slate-500 font-mono">
+                <div className="flex items-center gap-1.5">
+                  <span className="w-2.5 h-2.5 rounded-full bg-slate-300" />
+                  <span className="w-2.5 h-2.5 rounded-full bg-slate-300" />
+                  <span className="w-2.5 h-2.5 rounded-full bg-slate-300" />
+                  <span className="ml-2 font-sans font-bold text-slate-700 hidden sm:inline">
+                    MivizHub Operations Engine • Live Flow
+                  </span>
+                </div>
+                <div className="flex items-center gap-2 font-sans font-semibold text-emerald-600 bg-emerald-50 px-2.5 py-1 rounded-full border border-emerald-200/60 text-[11px]">
+                  <span className="relative flex h-2 w-2">
+                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
+                    <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
+                  </span>
+                  <span>Autonomous Pipeline Active</span>
+                </div>
+              </div>
+
               <div className="flex flex-col md:flex-row items-center justify-between gap-4 md:gap-5">
                 
                 {/* Node 1: Inbound Lead Capture */}
-                <div className="flex-1 flex items-center gap-3 text-left w-full p-3 rounded-xl bg-slate-50 border border-slate-200/80 hover:bg-blue-50/40 hover:border-blue-300 transition-all duration-200">
-                  <div className="w-10 h-10 rounded-xl bg-blue-100 text-blue-700 flex items-center justify-center flex-shrink-0 text-xl shadow-sm">
+                <motion.div 
+                  whileHover={{ y: -3, scale: 1.01 }}
+                  transition={{ duration: 0.2 }}
+                  className="flex-1 flex items-center gap-3 text-left w-full p-3.5 rounded-2xl bg-gradient-to-b from-blue-50/60 to-slate-50 border border-blue-200/80 hover:border-blue-400 hover:shadow-lg transition-all duration-200 cursor-default"
+                >
+                  <div className="w-11 h-11 rounded-xl bg-blue-600 text-white flex items-center justify-center flex-shrink-0 text-xl shadow-md shadow-blue-500/25">
                     🔍
                   </div>
                   <div>
-                    <span className="font-sans text-[11px] font-bold text-blue-600 uppercase tracking-wider block">Stage 1 • Traffic</span>
-                    <h4 className="font-heading text-sm font-bold text-slate-900 leading-snug">SEO &amp; Local Search</h4>
-                    <span className="font-sans text-xs text-slate-500">Google Maps, Search &amp; Ads</span>
+                    <span className="font-sans text-[11px] font-extrabold text-blue-600 uppercase tracking-wider block">Stage 01 • Discovery</span>
+                    <h4 className="font-heading text-sm font-bold text-slate-900 leading-snug">SEO &amp; Local Maps</h4>
+                    <span className="font-sans text-xs text-slate-500">Nearby high-intent buyers find you first</span>
                   </div>
-                </div>
+                </motion.div>
 
-                {/* Connector Arrow (Down on mobile, Right on desktop) */}
+                {/* Connector Arrow */}
                 <div className="flex text-blue-500 items-center justify-center py-1 md:py-0">
-                  <ArrowRight className="hidden md:block w-5 h-5 animate-pulse" />
-                  <ArrowDown className="md:hidden w-4 h-4 animate-bounce" />
+                  <ArrowRight className="hidden md:block w-5 h-5 animate-pulse text-blue-600" />
+                  <ArrowDown className="md:hidden w-4 h-4 animate-bounce text-blue-600" />
                 </div>
 
                 {/* Node 2: AI Qualification */}
-                <div className="flex-1 flex items-center gap-3 text-left w-full p-3 rounded-xl bg-indigo-50/60 border border-indigo-200/80 hover:bg-indigo-50 hover:border-indigo-300 transition-all duration-200">
-                  <div className="w-10 h-10 rounded-xl bg-indigo-600 text-white flex items-center justify-center flex-shrink-0 text-xl shadow-md shadow-indigo-500/20">
+                <motion.div 
+                  whileHover={{ y: -3, scale: 1.01 }}
+                  transition={{ duration: 0.2 }}
+                  className="flex-1 flex items-center gap-3 text-left w-full p-3.5 rounded-2xl bg-gradient-to-b from-indigo-50/70 to-slate-50 border border-indigo-200/80 hover:border-indigo-400 hover:shadow-lg transition-all duration-200 cursor-default"
+                >
+                  <div className="w-11 h-11 rounded-xl bg-indigo-600 text-white flex items-center justify-center flex-shrink-0 text-xl shadow-md shadow-indigo-500/25">
                     🤖
                   </div>
                   <div>
-                    <span className="font-sans text-[11px] font-bold text-indigo-700 uppercase tracking-wider block">Stage 2 • 24/7 AI Ops</span>
+                    <span className="font-sans text-[11px] font-extrabold text-indigo-700 uppercase tracking-wider block">Stage 02 • 24/7 AI Ops</span>
                     <h4 className="font-heading text-sm font-bold text-slate-900 leading-snug">Instant Qualification</h4>
-                    <span className="font-sans text-xs text-slate-500">&lt;2 min response to every enquiry</span>
+                    <span className="font-sans text-xs text-slate-500">&lt;60s response to all calls &amp; inquiries</span>
                   </div>
-                </div>
+                </motion.div>
 
-                {/* Connector Arrow (Down on mobile, Right on desktop) */}
+                {/* Connector Arrow */}
                 <div className="flex text-emerald-500 items-center justify-center py-1 md:py-0">
-                  <ArrowRight className="hidden md:block w-5 h-5 animate-pulse" />
-                  <ArrowDown className="md:hidden w-4 h-4 animate-bounce" />
+                  <ArrowRight className="hidden md:block w-5 h-5 animate-pulse text-emerald-600" />
+                  <ArrowDown className="md:hidden w-4 h-4 animate-bounce text-emerald-600" />
                 </div>
 
                 {/* Node 3: Revenue Pipeline */}
-                <div className="flex-1 flex items-center gap-3 text-left w-full p-3 rounded-xl bg-slate-50 border border-slate-200/80 hover:bg-emerald-50/40 hover:border-emerald-300 transition-all duration-200">
-                  <div className="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center flex-shrink-0 text-xl shadow-sm">
+                <motion.div 
+                  whileHover={{ y: -3, scale: 1.01 }}
+                  transition={{ duration: 0.2 }}
+                  className="flex-1 flex items-center gap-3 text-left w-full p-3.5 rounded-2xl bg-gradient-to-b from-emerald-50/60 to-slate-50 border border-emerald-200/80 hover:border-emerald-400 hover:shadow-lg transition-all duration-200 cursor-default"
+                >
+                  <div className="w-11 h-11 rounded-xl bg-emerald-600 text-white flex items-center justify-center flex-shrink-0 text-xl shadow-md shadow-emerald-500/25">
                     📈
                   </div>
                   <div>
-                    <span className="font-sans text-[11px] font-bold text-emerald-700 uppercase tracking-wider block">Stage 3 • Revenue</span>
-                    <h4 className="font-heading text-sm font-bold text-slate-900 leading-snug">Automated Quotation Flow</h4>
-                    <span className="font-sans text-xs text-slate-500">Fast proposal follow-up &amp; wins</span>
+                    <span className="font-sans text-[11px] font-extrabold text-emerald-700 uppercase tracking-wider block">Stage 03 • Revenue</span>
+                    <h4 className="font-heading text-sm font-bold text-slate-900 leading-snug">Quotation &amp; Follow-up</h4>
+                    <span className="font-sans text-xs text-slate-500">Automated deal tracking into your CRM</span>
                   </div>
-                </div>
+                </motion.div>
 
               </div>
 
-              {/* Bottom Quick Metric Ticker with Real Emojis */}
+              {/* Bottom Quick Metric Ticker with Enhanced Visuals */}
               <div className="mt-4 pt-3.5 border-t border-slate-100 flex flex-wrap items-center justify-center sm:justify-between gap-3 text-xs font-semibold text-slate-600">
-                <span className="flex items-center gap-1.5">
-                  <span>⚡</span> &lt;2 Min Enquiry Response
+                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-50 border border-slate-200/80">
+                  <span>⚡</span> &lt;60s Inbound Response
                 </span>
-                <span className="flex items-center gap-1.5">
-                  <span>📞</span> Zero Missed Calls or Leads
+                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-50 border border-slate-200/80">
+                  <span>📞</span> Zero Missed Enquiries
                 </span>
-                <span className="flex items-center gap-1.5">
-                  <span>🛠️</span> Plug and Play With Your Tools
+                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-50 border border-slate-200/80">
+                  <span>🛠️</span> Integrates With Your Stack
                 </span>
               </div>
             </div>

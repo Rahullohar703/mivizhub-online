@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
+import { motion, AnimatePresence } from 'framer-motion';
 import { 
   ArrowRight, Search, Globe, FileText, Share2, Target, 
   CheckCircle2, Sparkles, TrendingUp, ShieldCheck, Activity, Zap 
@@ -160,96 +161,136 @@ export default function GrowthHero({ onOpenBooking, onSelectPlan }) {
             {/* Luminous Top Edge Glow */}
             <div className="absolute top-0 inset-x-0 h-px bg-gradient-to-r from-transparent via-[#31c0de]/80 to-transparent" />
 
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-              
-              {/* Left Column: What We Build & Deliver (7 cols) */}
-              <div className="lg:col-span-7">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 text-xs font-semibold uppercase tracking-wider mb-3">
-                  <span className="w-1.5 h-1.5 rounded-full bg-cyan-400" />
-                  {currentTimeline.phase}
+            <AnimatePresence mode="wait">
+              <motion.div
+                key={activeTimeline}
+                initial={{ opacity: 0, y: 8 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0, y: -8 }}
+                transition={{ duration: 0.25, ease: "easeOut" }}
+                className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center"
+              >
+                
+                {/* Left Column: What We Build & Deliver (7 cols) */}
+                <div className="lg:col-span-7">
+                  <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 text-xs font-semibold uppercase tracking-wider mb-3">
+                    <span className="w-1.5 h-1.5 rounded-full bg-cyan-400" />
+                    {currentTimeline.phase}
+                  </div>
+
+                  <h3 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight leading-snug mb-3">
+                    {currentTimeline.headline}
+                  </h3>
+
+                  <p className="text-sm sm:text-base text-gray-300 leading-relaxed font-normal mb-8">
+                    {currentTimeline.desc}
+                  </p>
+
+                  {/* 4 Crisp Visual Deliverable Pills */}
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    {currentTimeline.deliverables.map((item, idx) => {
+                      const Icon = item.icon;
+                      return (
+                        <motion.div 
+                          key={idx}
+                          whileHover={{ y: -2 }}
+                          transition={{ duration: 0.2 }}
+                          className="p-3.5 rounded-xl bg-white/[0.03] border border-white/10 hover:border-cyan-500/30 transition-all flex items-center gap-3 group cursor-default"
+                        >
+                          <div className="w-9 h-9 rounded-lg bg-cyan-500/10 border border-cyan-500/20 flex items-center justify-center text-[#31c0de] flex-shrink-0 group-hover:scale-105 transition-transform">
+                            <Icon className="w-4 h-4" />
+                          </div>
+                          <div className="overflow-hidden">
+                            <div className="text-xs font-semibold text-white truncate">{item.title}</div>
+                            <div className="text-[11px] text-gray-400 truncate">{item.status}</div>
+                          </div>
+                        </motion.div>
+                      );
+                    })}
+                  </div>
                 </div>
 
-                <h3 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight leading-snug mb-3">
-                  {currentTimeline.headline}
-                </h3>
-
-                <p className="text-sm sm:text-base text-gray-300 leading-relaxed font-normal mb-8">
-                  {currentTimeline.desc}
-                </p>
-
-                {/* 4 Crisp Visual Deliverable Pills */}
-                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                  {currentTimeline.deliverables.map((item, idx) => {
-                    const Icon = item.icon;
-                    return (
-                      <div 
-                        key={idx}
-                        className="p-3.5 rounded-xl bg-white/[0.03] border border-white/10 hover:border-cyan-500/30 transition-all flex items-center gap-3 group"
-                      >
-                        <div className="w-9 h-9 rounded-lg bg-cyan-500/10 border border-cyan-500/20 flex items-center justify-center text-[#31c0de] flex-shrink-0 group-hover:scale-105 transition-transform">
-                          <Icon className="w-4 h-4" />
-                        </div>
-                        <div className="overflow-hidden">
-                          <div className="text-xs font-semibold text-white truncate">{item.title}</div>
-                          <div className="text-[11px] text-gray-400 truncate">{item.status}</div>
-                        </div>
+                {/* Right Column: Live Performance Cockpit (5 cols) */}
+                <div className="lg:col-span-5">
+                  <div className="rounded-2xl bg-[#070b14]/90 border border-white/10 p-5 sm:p-6 shadow-inner relative">
+                    
+                    {/* Cockpit Header */}
+                    <div className="flex items-center justify-between pb-4 mb-4 border-b border-white/10">
+                      <div className="flex items-center gap-2">
+                        <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse" />
+                        <span className="text-xs font-semibold text-white tracking-wide uppercase">
+                          Live System Metrics
+                        </span>
                       </div>
-                    );
-                  })}
-                </div>
-              </div>
-
-              {/* Right Column: Live Performance Cockpit (5 cols) */}
-              <div className="lg:col-span-5">
-                <div className="rounded-2xl bg-[#070b14]/90 border border-white/10 p-5 sm:p-6 shadow-inner relative">
-                  
-                  {/* Cockpit Header */}
-                  <div className="flex items-center justify-between pb-4 mb-4 border-b border-white/10">
-                    <div className="flex items-center gap-2">
-                      <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse" />
-                      <span className="text-xs font-semibold text-white tracking-wide uppercase">
-                        Live System Metrics
+                      <span className="text-[11px] text-gray-400 font-medium">
+                        Real-Time Target
                       </span>
                     </div>
-                    <span className="text-[11px] text-gray-400 font-medium">
-                      Real-Time Target
-                    </span>
-                  </div>
 
-                  {/* Dynamic Progress Bars & Stats */}
-                  <div className="space-y-4">
-                    {currentTimeline.metrics.map((m, idx) => (
-                      <div key={idx}>
-                        <div className="flex items-center justify-between text-xs mb-1.5">
-                          <span className="text-gray-300 font-medium">{m.label}</span>
-                          <span className={`font-bold ${m.color}`}>{m.val}</span>
+                    {/* Dynamic Progress Bars & Stats */}
+                    <div className="space-y-4">
+                      {currentTimeline.metrics.map((m, idx) => (
+                        <div key={idx}>
+                          <div className="flex items-center justify-between text-xs mb-1.5">
+                            <span className="text-gray-300 font-medium">{m.label}</span>
+                            <span className={`font-bold ${m.color}`}>{m.val}</span>
+                          </div>
+                          <div className="w-full h-2 rounded-full bg-white/5 overflow-hidden p-0.5">
+                            <motion.div 
+                              initial={{ width: 0 }}
+                              animate={{ width: `${m.bar}%` }}
+                              transition={{ duration: 0.6, ease: "easeOut" }}
+                              className="h-full rounded-full bg-gradient-to-r from-cyan-500 to-blue-500"
+                            />
+                          </div>
+                          <div className="text-[10px] text-gray-400 mt-1">
+                            {m.sub}
+                          </div>
                         </div>
-                        <div className="w-full h-2 rounded-full bg-white/5 overflow-hidden p-0.5">
-                          <div 
-                            className="h-full rounded-full bg-gradient-to-r from-cyan-500 to-blue-500 transition-all duration-700 ease-out"
-                            style={{ width: `${m.bar}%` }}
-                          />
+                      ))}
+                    </div>
+
+                    {/* Live Telemetry Event Stream */}
+                    <div className="mt-4 pt-4 border-t border-white/10 space-y-2">
+                      <div className="text-[10px] font-bold uppercase tracking-wider text-gray-400 flex items-center justify-between">
+                        <span>Autonomous System Feed</span>
+                        <span className="text-emerald-400 font-mono flex items-center gap-1.5">
+                          <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
+                          LIVE
+                        </span>
+                      </div>
+                      <div className="space-y-1.5 text-[11px] font-sans">
+                        <div className="p-2 rounded-lg bg-white/[0.04] border border-white/10 flex items-center justify-between text-gray-300">
+                          <span className="flex items-center gap-2 truncate">
+                            <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 flex-shrink-0 animate-ping" />
+                            <span className="text-white font-medium">Inbound Call Captured</span> • Inspection scheduled
+                          </span>
+                          <span className="text-gray-400 text-[10px] flex-shrink-0 ml-2 font-mono">2m ago</span>
                         </div>
-                        <div className="text-[10px] text-gray-400 mt-1">
-                          {m.sub}
+                        <div className="p-2 rounded-lg bg-white/[0.04] border border-white/10 flex items-center justify-between text-gray-300">
+                          <span className="flex items-center gap-2 truncate">
+                            <span className="w-1.5 h-1.5 rounded-full bg-cyan-400 flex-shrink-0" />
+                            <span className="text-white font-medium">Google Maps #1</span> • Local commercial query
+                          </span>
+                          <span className="text-gray-400 text-[10px] flex-shrink-0 ml-2 font-mono">11m ago</span>
                         </div>
                       </div>
-                    ))}
-                  </div>
+                    </div>
 
-                  {/* Cockpit Footer */}
-                  <div className="mt-5 pt-3.5 border-t border-white/10 flex items-center justify-between text-[11px] text-gray-400">
-                    <span className="flex items-center gap-1.5 text-emerald-400 font-semibold">
-                      <CheckCircle2 className="w-3.5 h-3.5" />
-                      <span>Zero Manual Setup</span>
-                    </span>
-                    <span className="text-gray-400">100% Done-For-You</span>
-                  </div>
+                    {/* Cockpit Footer */}
+                    <div className="mt-5 pt-3.5 border-t border-white/10 flex items-center justify-between text-[11px] text-gray-400">
+                      <span className="flex items-center gap-1.5 text-emerald-400 font-semibold">
+                        <CheckCircle2 className="w-3.5 h-3.5" />
+                        <span>Zero Manual Setup</span>
+                      </span>
+                      <span className="text-gray-400">100% Done-For-You</span>
+                    </div>
 
+                  </div>
                 </div>
-              </div>
 
-            </div>
+              </motion.div>
+            </AnimatePresence>
 
           </div>
 

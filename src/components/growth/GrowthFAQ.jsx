@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { motion, AnimatePresence } from 'framer-motion';
 import Container from '../ui/Container';
 import Section from '../ui/Section';
 import { ChevronDown } from 'lucide-react';
@@ -63,11 +64,14 @@ export default function GrowthFAQ() {
             return (
               <div 
                 key={faq.q} 
-                className="bg-[#121216] border border-white/10 rounded-2xl overflow-hidden shadow-md"
+                className="bg-[#121216] border border-white/10 rounded-2xl overflow-hidden shadow-md transition-all hover:border-white/20"
               >
                 <button 
+                  type="button"
+                  aria-expanded={isOpen}
+                  aria-controls={`growth-faq-${idx}`}
                   onClick={() => toggle(idx)}
-                  className="w-full px-6 py-5 sm:px-8 sm:py-6 text-left flex items-center justify-between gap-4 transition-colors hover:bg-white/[0.02]"
+                  className="w-full px-6 py-5 sm:px-8 sm:py-6 text-left flex items-center justify-between gap-4 transition-colors hover:bg-white/[0.02] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#31c0de]"
                 >
                   <span className="text-base sm:text-lg font-bold text-white">
                     {faq.q}
@@ -80,11 +84,23 @@ export default function GrowthFAQ() {
                   </div>
                 </button>
 
-                {isOpen && (
-                  <div className="px-6 pb-6 sm:px-8 sm:pb-6 text-sm sm:text-base text-gray-300 leading-relaxed border-t border-white/5 pt-4">
-                    {faq.a}
-                  </div>
-                )}
+                <AnimatePresence initial={false}>
+                  {isOpen && (
+                    <motion.div
+                      id={`growth-faq-${idx}`}
+                      role="region"
+                      initial={{ height: 0, opacity: 0 }}
+                      animate={{ height: "auto", opacity: 1 }}
+                      exit={{ height: 0, opacity: 0 }}
+                      transition={{ duration: 0.25, ease: "easeInOut" }}
+                      className="overflow-hidden"
+                    >
+                      <div className="px-6 pb-6 sm:px-8 sm:pb-6 text-sm sm:text-base text-gray-300 leading-relaxed border-t border-white/5 pt-4 font-normal">
+                        {faq.a}
+                      </div>
+                    </motion.div>
+                  )}
+                </AnimatePresence>
               </div>
             );
           })}

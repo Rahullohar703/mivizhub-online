@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, Suspense, lazy } from 'react';
 import { Routes, Route, Navigate } from 'react-router-dom';
 import ScrollToTop from './components/ScrollToTop';
 import Navbar from './components/Navbar';
@@ -20,11 +20,13 @@ import SectionPricing from './components/SectionPricing';
 import SectionFAQ from './components/SectionFAQ';
 import SectionCTA from './components/SectionCTA';
 import Footer from './components/Footer';
-import GrowthPage from './pages/GrowthPage';
-import BlogPage from './pages/BlogPage';
-import BlogPostPage from './pages/BlogPostPage';
-import CaseStudyPage from './pages/CaseStudyPage';
-import CaseStudyDetailPage from './pages/CaseStudyDetailPage';
+
+// Dynamic code splitting for secondary routes
+const GrowthPage = lazy(() => import('./pages/GrowthPage'));
+const BlogPage = lazy(() => import('./pages/BlogPage'));
+const BlogPostPage = lazy(() => import('./pages/BlogPostPage'));
+const CaseStudyPage = lazy(() => import('./pages/CaseStudyPage'));
+const CaseStudyDetailPage = lazy(() => import('./pages/CaseStudyDetailPage'));
 
 import { getBookingUrl } from './config/booking';
 
@@ -98,17 +100,23 @@ export default function App() {
     <div className="font-sans antialiased text-slate-900 bg-white selection:bg-blue-600 selection:text-white min-h-screen">
       <ScrollToTop />
       <Navbar onOpenBooking={handleOpenBooking} />
-      <Routes>
-        <Route path="/" element={<HomePage onOpenBooking={handleOpenBooking} />} />
-        <Route path="/growth" element={<GrowthPage onOpenBooking={handleOpenBooking} />} />
-        <Route path="/blog" element={<BlogPage onOpenBooking={handleOpenBooking} />} />
-        <Route path="/blog/:slug" element={<BlogPostPage onOpenBooking={handleOpenBooking} />} />
-        <Route path="/casestudy" element={<CaseStudyPage onOpenBooking={handleOpenBooking} />} />
-        <Route path="/casestudies" element={<Navigate to="/casestudy" replace />} />
-        <Route path="/blogs" element={<Navigate to="/blog" replace />} />
-        <Route path="/casestudy/:slug" element={<CaseStudyDetailPage onOpenBooking={handleOpenBooking} />} />
-        <Route path="*" element={<Navigate to="/" replace />} />
-      </Routes>
+      <Suspense fallback={
+        <div className="min-h-[60vh] flex items-center justify-center bg-white" aria-live="polite">
+          <div className="w-8 h-8 rounded-full border-2 border-blue-600 border-t-transparent animate-spin" />
+        </div>
+      }>
+        <Routes>
+          <Route path="/" element={<HomePage onOpenBooking={handleOpenBooking} />} />
+          <Route path="/growth" element={<GrowthPage onOpenBooking={handleOpenBooking} />} />
+          <Route path="/blog" element={<BlogPage onOpenBooking={handleOpenBooking} />} />
+          <Route path="/blog/:slug" element={<BlogPostPage onOpenBooking={handleOpenBooking} />} />
+          <Route path="/casestudy" element={<CaseStudyPage onOpenBooking={handleOpenBooking} />} />
+          <Route path="/casestudies" element={<Navigate to="/casestudy" replace />} />
+          <Route path="/blogs" element={<Navigate to="/blog" replace />} />
+          <Route path="/casestudy/:slug" element={<CaseStudyDetailPage onOpenBooking={handleOpenBooking} />} />
+          <Route path="*" element={<Navigate to="/" replace />} />
+        </Routes>
+      </Suspense>
       <Footer onOpenBooking={handleOpenBooking} />
     </div>
   );

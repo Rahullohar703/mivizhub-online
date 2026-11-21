@@ -1,5 +1,6 @@
 import React from 'react';
 import { useNavigate } from 'react-router-dom';
+import { motion } from 'framer-motion';
 import Container from '../ui/Container';
 import Section from '../ui/Section';
 import { ArrowFillButton } from '../ui/arrow-fill-button';
@@ -96,13 +97,18 @@ export default function GrowthFinalCTA({ onOpenBooking, onSelectPlan }) {
 
         {/* Three Visual Pathway Cards */}
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 max-w-6xl mx-auto mb-20">
-          {choices.map((c) => {
+          {choices.map((c, idx) => {
             const Icon = c.icon;
 
             return (
-              <div
+              <motion.div
                 key={c.eyebrow}
-                className={`rounded-3xl p-7 sm:p-8 flex flex-col justify-between transition-all duration-300 relative group ${
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.45, delay: idx * 0.12 }}
+                whileHover={{ y: -6, transition: { duration: 0.25 } }}
+                className={`rounded-3xl p-7 sm:p-8 flex flex-col justify-between transition-all duration-300 relative group cursor-default ${
                   c.isPrimary
                     ? "bg-[#11131a] border-2 border-cyan-500/60 shadow-2xl shadow-cyan-950/40"
                     : "bg-[#11131a] border border-white/10 hover:border-white/20"
@@ -165,7 +171,7 @@ export default function GrowthFinalCTA({ onOpenBooking, onSelectPlan }) {
                     {c.cta}
                   </ArrowFillButton>
                 </div>
-              </div>
+              </motion.div>
             );
           })}
         </div>

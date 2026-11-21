@@ -143,10 +143,11 @@ export default function SectionServices({ onOpenBooking }) {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: idx * 0.15 }}
-              className={`group bg-white rounded-3xl p-6 sm:p-9 flex flex-col justify-between transition-all duration-300 shadow-md hover:shadow-2xl hover:-translate-y-2 relative border-2 ${sol.borderTop} ${sol.hoverBorder} ${
+              whileHover={{ y: -6, transition: { duration: 0.25 } }}
+              className={`group rounded-3xl p-6 sm:p-9 flex flex-col justify-between transition-all duration-300 shadow-md hover:shadow-2xl relative border-2 ${sol.borderTop} ${sol.hoverBorder} ${
                 sol.isPopular 
-                  ? 'border-indigo-400 ring-4 ring-indigo-500/10' 
-                  : 'border-slate-200/90'
+                  ? 'border-indigo-400 ring-4 ring-indigo-500/15 shadow-xl shadow-indigo-500/10 bg-gradient-to-b from-white via-indigo-50/20 to-indigo-50/40' 
+                  : 'border-slate-200/90 bg-gradient-to-b from-white via-white to-slate-50/60'
               }`}
             >
               <div>

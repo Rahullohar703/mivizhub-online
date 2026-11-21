@@ -1,6 +1,3 @@
-import { CASE_STUDIES } from '../data/caseStudies.js';
-import { BLOG_POSTS } from '../data/blogs.js';
-
 /**
  * Centralized Cal.com Booking Configuration
  * Configured with dedicated links for each service track.
@@ -78,22 +75,14 @@ export function getBookingUrl(context) {
       return CAL_LINKS.GROWTH_500;
     }
 
-    // /casestudy/:slug route resolves from the matched case study
-    if (path.startsWith('/casestudy/')) {
-      const slug = path.replace('/casestudy/', '').replace(/\/$/, '');
-      const study = CASE_STUDIES.find(s => s.slug === slug || s.legacySlug === slug);
-      if (study) {
-        return getBookingUrl(study);
-      }
+    // /casestudy routes default to AI Staffing Consultation
+    if (path.startsWith('/casestudy')) {
+      return CAL_LINKS.AI_STAFFING;
     }
 
-    // /blog/:slug route resolves from the matched blog post
-    if (path.startsWith('/blog/')) {
-      const slug = path.replace('/blog/', '').replace(/\/$/, '');
-      const post = BLOG_POSTS.find(p => p.slug === slug);
-      if (post) {
-        return getBookingUrl(post);
-      }
+    // /blog routes default to AI Staffing Consultation
+    if (path.startsWith('/blog')) {
+      return CAL_LINKS.AI_STAFFING;
     }
   }
 

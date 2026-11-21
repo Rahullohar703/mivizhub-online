@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { motion, AnimatePresence } from 'framer-motion';
 import Container from './ui/Container';
 import Section from './ui/Section';
 import { ChevronDown } from 'lucide-react';
@@ -74,8 +75,11 @@ export default function SectionFAQ() {
                 }`}
               >
                 <button 
+                  type="button"
+                  aria-expanded={isOpen}
+                  aria-controls={`home-faq-${idx}`}
                   onClick={() => setOpen(isOpen ? -1 : idx)}
-                  className="w-full text-left px-5 sm:px-6 py-4 sm:py-5 font-heading font-bold text-base sm:text-lg text-slate-900 hover:text-blue-600 transition-colors flex justify-between items-center gap-4 cursor-pointer"
+                  className="w-full text-left px-5 sm:px-6 py-4 sm:py-5 font-heading font-bold text-base sm:text-lg text-slate-900 hover:text-blue-600 transition-colors flex justify-between items-center gap-4 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-600"
                 >
                   <span className={`${isOpen ? 'text-blue-600' : 'text-slate-900'} transition-colors leading-snug`}>
                     {faq.q}
@@ -91,11 +95,23 @@ export default function SectionFAQ() {
                   </div>
                 </button>
 
-                {isOpen && (
-                  <div className="px-5 sm:px-6 pb-5 sm:pb-6 font-sans text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-100 pt-4 font-normal">
-                    {faq.a}
-                  </div>
-                )}
+                <AnimatePresence initial={false}>
+                  {isOpen && (
+                    <motion.div
+                      id={`home-faq-${idx}`}
+                      role="region"
+                      initial={{ height: 0, opacity: 0 }}
+                      animate={{ height: "auto", opacity: 1 }}
+                      exit={{ height: 0, opacity: 0 }}
+                      transition={{ duration: 0.25, ease: "easeInOut" }}
+                      className="overflow-hidden"
+                    >
+                      <div className="px-5 sm:px-6 pb-5 sm:pb-6 font-sans text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-100 pt-4 font-normal">
+                        {faq.a}
+                      </div>
+                    </motion.div>
+                  )}
+                </AnimatePresence>
               </div>
             );
           })}

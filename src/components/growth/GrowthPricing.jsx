@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
+import { motion, AnimatePresence } from 'framer-motion';
 import Container from '../ui/Container';
 import Section from '../ui/Section';
 import { 
@@ -60,17 +61,25 @@ function FeatureBullet({ label, activeTooltip, onToggleTooltip }) {
             <Info className="w-3.5 h-3.5" />
           </button>
 
-          {isTooltipOpen && (
-            <div className="absolute right-0 bottom-full mb-2 w-64 sm:w-72 bg-[#1a1a24] border border-white/20 rounded-xl p-3.5 shadow-2xl text-xs text-gray-200 z-50 pointer-events-none">
-              <div className="font-bold text-white mb-1 flex items-center gap-1.5">
-                <span className="w-1.5 h-1.5 rounded-full bg-[#31c0de]" />
-                <span>{label}</span>
-              </div>
-              <p className="text-gray-300 leading-relaxed font-normal">
-                {tooltipText}
-              </p>
-            </div>
-          )}
+          <AnimatePresence>
+            {isTooltipOpen && (
+              <motion.div 
+                initial={{ opacity: 0, scale: 0.95, y: 4 }}
+                animate={{ opacity: 1, scale: 1, y: 0 }}
+                exit={{ opacity: 0, scale: 0.95, y: 4 }}
+                transition={{ duration: 0.15, ease: "easeOut" }}
+                className="absolute right-0 bottom-full mb-2 w-64 sm:w-72 bg-[#1a1a24] border border-white/20 rounded-xl p-3.5 shadow-2xl text-xs text-gray-200 z-50 pointer-events-none"
+              >
+                <div className="font-bold text-white mb-1 flex items-center gap-1.5">
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#31c0de]" />
+                  <span>{label}</span>
+                </div>
+                <p className="text-gray-300 leading-relaxed font-normal">
+                  {tooltipText}
+                </p>
+              </motion.div>
+            )}
+          </AnimatePresence>
         </div>
       )}
     </li>
@@ -79,10 +88,17 @@ function FeatureBullet({ label, activeTooltip, onToggleTooltip }) {
 
 export default function GrowthPricing({ onOpenBooking }) {
   const [activeTooltip, setActiveTooltip] = useState(null);
+  const [billingCycle, setBillingCycle] = useState('monthly'); // 'monthly' | 'annual'
 
   const handleToggleTooltip = (name) => {
     setActiveTooltip(activeTooltip === name ? null : name);
   };
+
+  const isAnnual = billingCycle === 'annual';
+  const presencePrice = isAnnual ? "$199" : "$250";
+  const presenceSub = isAnnual ? "$2,388 billed annually (save $612)" : "Billed monthly, cancel anytime";
+  const growthPrice = isAnnual ? "$399" : "$500";
+  const growthSub = isAnnual ? "$4,788 billed annually (save $1,212)" : "Billed monthly, cancel anytime";
 
   return (
     <Section id="pricing" className="py-24 bg-gradient-to-b from-[#0b0e18] via-[#0f182c] to-[#090c14] border-b border-white/10 relative overflow-hidden">
@@ -93,7 +109,7 @@ export default function GrowthPricing({ onOpenBooking }) {
       <Container className="relative z-10">
         
         {/* Section Header */}
-        <div className="text-center max-w-4xl mx-auto mb-16">
+        <div className="text-center max-w-4xl mx-auto mb-10">
           <span className="text-xs sm:text-sm font-semibold uppercase tracking-wider text-[#31c0de] block mb-3">
             Transparent Pricing
           </span>
@@ -105,11 +121,49 @@ export default function GrowthPricing({ onOpenBooking }) {
           </p>
         </div>
 
+        {/* High-Impact Interactive Monthly / Annual Billing Toggle */}
+        <div className="flex items-center justify-center gap-3 mb-14">
+          <div className="bg-[#11131a] p-1.5 rounded-full border border-white/15 flex items-center gap-1.5 shadow-2xl backdrop-blur-md">
+            <button
+              type="button"
+              onClick={() => setBillingCycle('monthly')}
+              className={`px-5 py-2 rounded-full text-xs sm:text-sm font-bold transition-all duration-300 ${
+                !isAnnual
+                  ? 'bg-gradient-to-r from-[#31c0de] to-blue-600 text-white shadow-lg shadow-cyan-500/25 scale-[1.02]'
+                  : 'text-gray-400 hover:text-white'
+              }`}
+            >
+              Monthly Billing
+            </button>
+            <button
+              type="button"
+              onClick={() => setBillingCycle('annual')}
+              className={`px-5 py-2 rounded-full text-xs sm:text-sm font-bold transition-all duration-300 flex items-center gap-2 ${
+                isAnnual
+                  ? 'bg-gradient-to-r from-[#31c0de] to-blue-600 text-white shadow-lg shadow-cyan-500/25 scale-[1.02]'
+                  : 'text-gray-400 hover:text-white'
+              }`}
+            >
+              <span>Annual Billing</span>
+              <span className="text-[10px] font-black uppercase px-2 py-0.5 rounded-full bg-emerald-400 text-slate-950 tracking-wider shadow-sm">
+                SAVE 20%
+              </span>
+            </button>
+          </div>
+        </div>
+
         {/* Pricing Cards Grid */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 max-w-6xl mx-auto mb-16">
           
           {/* PLAN 1: $250/mo Presence */}
-          <div className="bg-[#11131a] border border-white/10 rounded-3xl p-6 sm:p-10 flex flex-col justify-between shadow-xl hover:border-white/20 transition-all relative">
+          <motion.div 
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.5 }}
+            whileHover={{ y: -4, transition: { duration: 0.2 } }}
+            className="bg-[#11131a] border border-white/10 rounded-3xl p-6 sm:p-10 flex flex-col justify-between shadow-xl hover:border-white/20 transition-all relative"
+          >
             <div>
               {/* Header Info */}
               <div className="flex flex-col sm:flex-row sm:items-center justify-between items-start gap-2 sm:gap-4 mb-4">
@@ -121,12 +175,24 @@ export default function GrowthPricing({ onOpenBooking }) {
                 </span>
               </div>
 
-              <div className="flex items-baseline gap-2 mb-2">
-                <span className="text-5xl sm:text-6xl font-extrabold text-white">
-                  $250
-                </span>
+              <div className="flex items-baseline gap-2 mb-1">
+                <AnimatePresence mode="wait">
+                  <motion.span 
+                    key={presencePrice}
+                    initial={{ opacity: 0, y: -6 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    exit={{ opacity: 0, y: 6 }}
+                    transition={{ duration: 0.2 }}
+                    className="text-5xl sm:text-6xl font-extrabold text-white"
+                  >
+                    {presencePrice}
+                  </motion.span>
+                </AnimatePresence>
                 <span className="text-gray-400 text-base font-semibold">/ month</span>
               </div>
+              <p className="text-xs text-[#38bdf8] font-medium mb-4">
+                {presenceSub}
+              </p>
 
               <h3 className="text-2xl sm:text-3xl font-bold text-white mb-2">
                 Presence
@@ -190,10 +256,17 @@ export default function GrowthPricing({ onOpenBooking }) {
                 Best for businesses establishing their online footprint.
               </p>
             </div>
-          </div>
+          </motion.div>
 
           {/* PLAN 2: $500/mo Growth (MOST POPULAR) */}
-          <div className="relative bg-[#10141e] border-2 border-[#31c0de] rounded-3xl p-6 sm:p-10 pt-7 sm:pt-10 flex flex-col justify-between shadow-[0_12px_50px_rgba(49,192,222,0.18)] transition-all">
+          <motion.div 
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.5, delay: 0.15 }}
+            whileHover={{ y: -6, transition: { duration: 0.2 } }}
+            className="relative bg-[#10141e] border-2 border-[#31c0de] rounded-3xl p-6 sm:p-10 pt-7 sm:pt-10 flex flex-col justify-between shadow-[0_12px_50px_rgba(49,192,222,0.22)] hover:shadow-[0_16px_60px_rgba(49,192,222,0.32)] transition-all"
+          >
             
             {/* Popular Ribbon */}
             <div className="absolute -top-4 left-1/2 -translate-x-1/2 z-20">
@@ -214,12 +287,24 @@ export default function GrowthPricing({ onOpenBooking }) {
                 </span>
               </div>
 
-              <div className="flex items-baseline gap-2 mb-2">
-                <span className="text-5xl sm:text-6xl font-extrabold text-white">
-                  $500
-                </span>
+              <div className="flex items-baseline gap-2 mb-1">
+                <AnimatePresence mode="wait">
+                  <motion.span 
+                    key={growthPrice}
+                    initial={{ opacity: 0, y: -6 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    exit={{ opacity: 0, y: 6 }}
+                    transition={{ duration: 0.2 }}
+                    className="text-5xl sm:text-6xl font-extrabold text-white"
+                  >
+                    {growthPrice}
+                  </motion.span>
+                </AnimatePresence>
                 <span className="text-gray-400 text-base font-semibold">/ month</span>
               </div>
+              <p className="text-xs text-[#31c0de] font-semibold mb-4">
+                {growthSub}
+              </p>
 
               <h3 className="text-2xl sm:text-3xl font-bold text-white mb-2">
                 Growth
@@ -280,7 +365,7 @@ export default function GrowthPricing({ onOpenBooking }) {
                 Best for businesses ready to generate active customer inquiries.
               </p>
             </div>
-          </div>
+          </motion.div>
 
         </div>
 
