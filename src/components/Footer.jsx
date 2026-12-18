@@ -85,7 +85,7 @@ export default function Footer({ onOpenBooking }) {
 
         {/* Bottom Bar */}
         <div className="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-500 font-medium">
-          <div>
+          <div suppressHydrationWarning>
             © {new Date().getFullYear()} MivizHub. All rights reserved.
           </div>
           <div className="flex items-center gap-6">

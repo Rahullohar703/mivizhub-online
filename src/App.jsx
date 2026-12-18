@@ -21,12 +21,28 @@ import SectionFAQ from './components/SectionFAQ';
 import SectionCTA from './components/SectionCTA';
 import Footer from './components/Footer';
 
-// Dynamic code splitting for secondary routes
-const GrowthPage = lazy(() => import('./pages/GrowthPage'));
-const BlogPage = lazy(() => import('./pages/BlogPage'));
-const BlogPostPage = lazy(() => import('./pages/BlogPostPage'));
-const CaseStudyPage = lazy(() => import('./pages/CaseStudyPage'));
-const CaseStudyDetailPage = lazy(() => import('./pages/CaseStudyDetailPage'));
+// Dynamic code splitting for secondary routes (preloaded smoothly during SSR hydration)
+const loadGrowthPage = () => import('./pages/GrowthPage');
+const loadBlogPage = () => import('./pages/BlogPage');
+const loadBlogPostPage = () => import('./pages/BlogPostPage');
+const loadCaseStudyPage = () => import('./pages/CaseStudyPage');
+const loadCaseStudyDetailPage = () => import('./pages/CaseStudyDetailPage');
+
+const LazyGrowthPage = lazy(loadGrowthPage);
+const LazyBlogPage = lazy(loadBlogPage);
+const LazyBlogPostPage = lazy(loadBlogPostPage);
+const LazyCaseStudyPage = lazy(loadCaseStudyPage);
+const LazyCaseStudyDetailPage = lazy(loadCaseStudyDetailPage);
+
+export function preloadRouteComponent(pathname) {
+  const path = (pathname || '/').toLowerCase();
+  if (path === '/growth' || path.startsWith('/growth/')) return loadGrowthPage();
+  if (path === '/blog' || path === '/blogs' || path === '/blog/' || path === '/blogs/') return loadBlogPage();
+  if (path.startsWith('/blog/') || path.startsWith('/blogs/')) return loadBlogPostPage();
+  if (path === '/casestudy' || path === '/casestudies' || path === '/casestudy/' || path === '/casestudies/') return loadCaseStudyPage();
+  if (path.startsWith('/casestudy/') || path.startsWith('/casestudies/')) return loadCaseStudyDetailPage();
+  return Promise.resolve();
+}
 
 import { getBookingUrl } from './config/booking';
 
@@ -90,7 +106,13 @@ function HomePage({ onOpenBooking }) {
   );
 }
 
-export default function App() {
+export default function App({ pages } = {}) {
+  const GrowthPage = pages?.GrowthPage || LazyGrowthPage;
+  const BlogPage = pages?.BlogPage || LazyBlogPage;
+  const BlogPostPage = pages?.BlogPostPage || LazyBlogPostPage;
+  const CaseStudyPage = pages?.CaseStudyPage || LazyCaseStudyPage;
+  const CaseStudyDetailPage = pages?.CaseStudyDetailPage || LazyCaseStudyDetailPage;
+
   const handleOpenBooking = (context) => {
     const url = getBookingUrl(context);
     window.open(url, "_blank");

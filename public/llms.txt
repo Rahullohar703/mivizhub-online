@@ -1,0 +1,112 @@
+# MivizHub
+
+> MivizHub builds marketing, lead generation, and AI automation systems for construction, real estate, engineering, manufacturing, and operations-heavy businesses.
+
+- Website: https://www.mivizhub.online/
+- Marketing & Growth Plans: https://www.mivizhub.online/growth
+- Client Case Studies: https://www.mivizhub.online/casestudy
+- Blog & Industry Playbooks: https://www.mivizhub.online/blog
+- Full Reference Documentation (for LLMs): https://www.mivizhub.online/llms-full.txt
+- Sitemap: https://www.mivizhub.online/sitemap.xml
+
+## Core Solutions
+- **Digital Presence**: Conversion-focused business websites, technical & on-page SEO, local SEO & Google Business Profile optimization, industry-specific landing pages, content strategy, and conversion tracking.
+- **Growth & Lead Generation**: Google Search and Meta advertising, dedicated conversion landing pages, lead capture and qualification, CRM & sales pipeline setup, attribution tracking, and automated follow-ups.
+- **AI Automation & Operations**: 24/7 AI call answering and enquiry capture, qualification and appointment booking, quotation follow-ups, CRM updates and lead routing, reminders, scheduling, and document/admin workflows.
+
+## Flat-Rate Monthly Growth Plans (/growth)
+- **Presence Plan — $250/month** ($199/mo billed annually at $2,388/yr; cancel anytime): Custom website/landing page, Google Business Profile optimization, GSC + GA4 setup, technical SEO, keyword research, 2-3 SEO articles/month, 4 social posts/month (LinkedIn, Instagram, Facebook), and content scheduling.
+- **Growth Plan — $500/month** ($399/mo billed annually at $4,788/yr; cancel anytime): Everything in Presence plus competitor & market research, monthly growth strategy, 4-6 SEO articles/month, 8-12 social posts/month, Google & Meta Ads management (ad spend paid separately to ad platforms), dedicated conversion landing pages, lead tracking & attribution, and follow-up automation.
+- Custom AI Automation & Operations scopes are quoted following a strategy call based on workflow and integration complexity.
+
+## Booking & Contact
+- AI Workforce / Automation Strategy Call: https://cal.com/rahul-lohar/ai-workforce-strategy-call
+- Business Growth Consultation ($250/mo Presence Plan): https://cal.com/rahul-lohar/business-growth-consultation
+- Lead Generation Strategy Call ($500/mo Growth Plan): https://cal.com/rahul-lohar/lead-generation-strategy-call
+
+## Industries Served
+- Construction & Design-Build (general contractors, civil contractors, residential/commercial builders, turnkey construction, remodeling)
+- Architecture & Engineering (architecture firms, interior design, MEP consultants, structural & civil engineering, PMC)
+- Real Estate & Property (developers, agencies, commercial real estate, property management, industrial & warehouse developers)
+- Specialty Contractors & Building Systems (HVAC, mechanical, plumbing, electrical, solar EPC, roofing, fire & safety, waterproofing)
+- Facility Management & Field Services (commercial cleaning, pest control, landscaping, building maintenance, security & restoration)
+- Manufacturing & Industrial (construction material manufacturers, industrial equipment, fabrication, building products, industrial distribution)
+- Logistics & Supply Chain (freight, construction logistics, equipment rental, warehousing, supply chain)
+
+## Case Studies (12)
+- [Reaching Google Map Pack #2 and Signing ₹8,50,000 in Residential Design Projects on the $250/mo Presence Plan](https://www.mivizhub.online/casestudy/luxury-interior-design-local-seo-ranking): Architecture & Interior Design — Relying purely on inconsistent word-of-mouth, this Gurgaon architecture studio had zero visibility on Google Maps when high-net-worth homeowners searched for nearby design firms. Instead of hiring an expensive agency, they deployed MivizHub's $250/mo Presence Plan.
+- [Increasing Website Inbound Conversion from 0.1% to 2.4% and Closing ₹6,80,000 in Sprint Retainers on a $250/mo Plan](https://www.mivizhub.online/casestudy/b2b-agency-website-redesign-conversion-optimization): IT Services & B2B SaaS — Getting 1,200 monthly website visits through developer referrals, this Bengaluru software boutique converted almost none of them into inquiry calls. Instead of paying ₹3 Lakhs to a web design agency, they used MivizHub's $250/mo Presence Plan.
+- [Cutting Google Ads Cost-Per-Lead by 69% and Securing $52,000 in Annual Commercial Janitorial Accounts on the $500/mo Growth Plan](https://www.mivizhub.online/casestudy/commercial-services-google-ads-landing-page-cpl): Commercial Mechanical & Facilities — Burning $3,200/month on Google PPC ads that sent high-cost clicks to a generic homepage, this Texas facility contractor attracted mostly cheap residential leads. MivizHub's $500/mo Growth Plan rebuilt their campaign architecture and dedicated landing pages.
+- [Scaling Organic Search from 800 to 14,500 Monthly Visitors and Adding ₹3,90,000 in Zero-Ad Monthly Revenue on the $500/mo Growth Plan](https://www.mivizhub.online/casestudy/d2c-ecommerce-organic-seo-topical-authority): E-Commerce & Retail — Bleeding ad spend on Meta where Customer Acquisition Cost (CAC) had surged by 28%, this clean skincare brand had zero organic presence. They deployed MivizHub's $500/mo Growth Plan to build an organic topical authority search engine.
+- [Securing ₹7,20,000 in Annual Retainers with Strategic B2B Content and Thought Leadership on the $500/mo Growth Plan](https://www.mivizhub.online/casestudy/b2b-financial-advisory-thought-leadership-pipeline): Legal & Professional Services — Struggling to attract funded startup founders for fractional CFO services, this Hyderabad boutique relied on an outdated corporate website and dormant LinkedIn profiles. MivizHub's $500/mo Growth Plan built a monthly thought leadership and distribution engine.
+- [How a Roofing Contractor Recovered $14,000 in Month 1 by Eliminating Missed Job-Site Calls](https://www.mivizhub.online/casestudy/residential-roofing-and-home-services): Home Services & Contracting — By deploying a 24/7 AI Receptionist and localized Google search optimization, this Texas roofing specialist captured 100% of emergency storm damage calls and boosted booked estimates by 34%.
+- [Eliminating 10-Minute Phone Queues and Boosting Confirmed Clinic Bookings by 38%](https://www.mivizhub.online/casestudy/medical-aesthetics-and-wellness-clinic): Healthcare & Medical Aesthetics — A multi-provider aesthetics and wellness clinic was drowning in morning telephone queues that stressed staff and frustrated patients. MivizHub deployed an AI Patient Concierge to handle scheduling and FAQs autonomously.
+- [Adding $85,000 to Legal Retainer Pipeline With 24/7 After-Hours Consultation Capture](https://www.mivizhub.online/casestudy/commercial-litigation-law-firm): Legal & Professional Services — This Chicago law firm captured after-hours litigation inquiries, qualified prospect eligibility, and scheduled preliminary consultations seamlessly using MivizHub's AI intake system.
+- [How an IT Consulting Firm Added ₹4,20,000 in Pipeline by Responding to Overseas Leads in Under 45 Seconds](https://www.mivizhub.online/casestudy/b2b-it-consulting-lead-qualification): IT Services & B2B SaaS — Operating out of Bangalore, this 14-person IT engineering firm missed lucrative US and European inbound leads while the team slept. MivizHub deployed an autonomous AI Sales Qualification agent to engage visitors and schedule discovery calls 24/7.
+- [Reducing Patient No-Shows by 42% and Protecting ₹1,85,000 Monthly for a Mumbai Dental Practice](https://www.mivizhub.online/casestudy/dental-clinic-patient-appointment-automation): Healthcare & Dental Care — With 4 dental chairs and 3 consulting specialists, this Mumbai dental practice suffered high no-show rates for root canals and cosmetic procedures. MivizHub automated two-way WhatsApp confirmations and after-hours call handling.
+- [How a CA Firm Automated GST & TDS Document Follow-Ups, Saving 25 Hours Weekly During Peak Filing](https://www.mivizhub.online/casestudy/accounting-firm-gst-tax-workflow-automation): Accounting & Tax Advisory — A 10-person Chartered Accountancy firm in Delhi NCR spent hours every month chasing SME clients for GST invoices, bank statements, and TDS challans. MivizHub built an automated multi-channel document intake workflow.
+- [Cutting Cash-on-Delivery (COD) RTO Losses by 31% with Automated WhatsApp Order Confirmations](https://www.mivizhub.online/casestudy/ecommerce-d2c-whatsapp-rto-automation): E-Commerce & Retail — Processing 120+ orders daily, this Pune apparel brand lost massive margins to fake or unconfirmed COD orders that were returned to origin. MivizHub deployed an automated WhatsApp address verification and live AI support assistant.
+
+## Blog & Playbooks (62)
+- [How to Automate Repetitive Tasks in a Small Business](https://www.mivizhub.online/blog/how-to-automate-repetitive-tasks-in-a-small-business) (Workflow Automation)
+- [How to Automate Customer Follow-Ups Without Hiring More Staff](https://www.mivizhub.online/blog/how-to-automate-customer-follow-ups-without-hiring-more-staff) (Sales & Follow-Up Automation)
+- [AI Agents vs Workflow Automation: What's the Difference?](https://www.mivizhub.online/blog/ai-agents-vs-workflow-automation-whats-the-difference) (AI & Automation Concepts)
+- [AI Assistants for Small Businesses: What Can They Actually Do?](https://www.mivizhub.online/blog/ai-assistants-for-small-businesses-what-can-they-actually-do) (AI Workforce)
+- [7 Business Processes You Can Automate With AI](https://www.mivizhub.online/blog/7-business-processes-you-can-automate-with-ai) (Process Automation)
+- [AI Automation vs Hiring an Employee: Costs, Benefits and Limitations](https://www.mivizhub.online/blog/ai-automation-vs-hiring-an-employee-costs-benefits-limitations) (Workforce Strategy & ROI)
+- [How to Automate Lead Management From Website Form to CRM](https://www.mivizhub.online/blog/how-to-automate-lead-management-from-website-form-to-crm) (Workflow Automation)
+- [How Much Does AI Automation Cost for a Small Business?](https://www.mivizhub.online/blog/how-much-does-ai-automation-cost-for-a-small-business) (Workforce Strategy & ROI)
+- [AI Employees Explained: What Businesses Can Delegate to AI](https://www.mivizhub.online/blog/ai-employees-explained-what-businesses-can-delegate-to-ai) (AI Workforce)
+- [How to Choose an AI Automation Agency for Your Business](https://www.mivizhub.online/blog/how-to-choose-an-ai-automation-agency-for-your-business) (Agency Selection & Buying Guide)
+- [AI Virtual Assistant vs Human Virtual Assistant for Small Businesses](https://www.mivizhub.online/blog/ai-virtual-assistant-vs-human-virtual-assistant-for-small-businesses) (Workforce Strategy & ROI)
+- [How to Connect Business Apps With AI Automation](https://www.mivizhub.online/blog/how-to-connect-business-apps-with-ai-automation) (Workflow Automation)
+- [How to Automate Email Management for a Small Business](https://www.mivizhub.online/blog/how-to-automate-email-management-for-a-small-business) (Workflow Automation)
+- [How to Automate Business Reports Using AI](https://www.mivizhub.online/blog/how-to-automate-business-reports-using-ai) (Workflow Automation)
+- [How to Automate Customer Onboarding for Service Businesses](https://www.mivizhub.online/blog/how-to-automate-customer-onboarding-for-service-businesses) (Workflow Automation)
+- [How to Automate Invoice Processing for Small Businesses](https://www.mivizhub.online/blog/how-to-automate-invoice-processing-for-small-businesses) (Workflow Automation)
+- [How to Automate Appointment Reminders and Reduce No-Shows](https://www.mivizhub.online/blog/how-to-automate-appointment-reminders-and-reduce-no-shows) (Workflow Automation)
+- [What Is an AI Agent Workflow? Real Business Examples](https://www.mivizhub.online/blog/what-is-an-ai-agent-workflow-real-business-examples) (AI Agents & Digital Workers)
+- [AI Agents for Sales: What Can They Handle Without Human Help?](https://www.mivizhub.online/blog/ai-agents-for-sales-what-can-they-handle-without-human-help) (AI Agents & Digital Workers)
+- [AI Agents for Customer Support: Use Cases and Limitations](https://www.mivizhub.online/blog/ai-agents-for-customer-support-use-cases-and-limitations) (AI Agents & Digital Workers)
+- [How to Measure the ROI of an AI Agent](https://www.mivizhub.online/blog/how-to-measure-the-roi-of-an-ai-agent) (Commercial Strategy & ROI)
+- [When Should a Business NOT Use an AI Agent?](https://www.mivizhub.online/blog/when-should-a-business-not-use-an-ai-agent) (Commercial Strategy & ROI)
+- [AI Automation for Digital Marketing Agencies: Practical Workflows](https://www.mivizhub.online/blog/ai-automation-for-digital-marketing-agencies-practical-workflows) (Industry Playbooks)
+- [AI Automation for Accounting Firms: Tasks to Automate First](https://www.mivizhub.online/blog/ai-automation-for-accounting-firms-tasks-to-automate-first) (Industry Playbooks)
+- [AI Automation for Recruitment Agencies: From CV Screening to Scheduling](https://www.mivizhub.online/blog/ai-automation-for-recruitment-agencies-from-cv-screening-to-scheduling) (Industry Playbooks)
+- [AI Automation for Property Management Companies](https://www.mivizhub.online/blog/ai-automation-for-property-management-companies) (Industry Playbooks)
+- [AI Automation for Online Stores: Customer Service and Order Workflows](https://www.mivizhub.online/blog/ai-automation-for-online-stores-customer-service-and-order-workflows) (Industry Playbooks)
+- [Custom AI Automation vs Off-the-Shelf Software: Which Should You Choose?](https://www.mivizhub.online/blog/custom-ai-automation-vs-off-the-shelf-software-which-should-you-choose) (Commercial Strategy & ROI)
+- [AI Automation Implementation Checklist for Small Businesses](https://www.mivizhub.online/blog/ai-automation-implementation-checklist-for-small-businesses) (Commercial Strategy & ROI)
+- [What to Include in an AI Automation Project Brief](https://www.mivizhub.online/blog/what-to-include-in-an-ai-automation-project-brief) (Commercial Strategy & ROI)
+- [How to Audit Your Business Before Introducing AI Automation](https://www.mivizhub.online/blog/how-to-audit-your-business-before-introducing-ai-automation) (Commercial Strategy & ROI)
+- [How to Keep AI Automation Reliable: Monitoring, Errors and Human Review](https://www.mivizhub.online/blog/how-to-keep-ai-automation-reliable-monitoring-errors-and-human-review) (Commercial Strategy & ROI)
+- [How to Automate Sales Pipeline Management for Small Businesses](https://www.mivizhub.online/blog/how-to-automate-sales-pipeline-management-for-small-businesses) (Sales & Follow-Up Automation)
+- [How to Automate Customer Support Tickets Without Losing the Human Touch](https://www.mivizhub.online/blog/how-to-automate-customer-support-tickets-without-losing-the-human-touch) (AI Agents & Digital Workers)
+- [How to Automate Data Extraction From Business Documents Using AI](https://www.mivizhub.online/blog/how-to-automate-data-extraction-from-business-documents-using-ai) (Workflow Automation)
+- [How to Automate Inventory Alerts and Low-Stock Notifications](https://www.mivizhub.online/blog/how-to-automate-inventory-alerts-and-low-stock-notifications) (Workflow Automation)
+- [How to Automate Spreadsheet Workflows Without Manual Copying and Pasting](https://www.mivizhub.online/blog/how-to-automate-spreadsheet-workflows-without-manual-copying-and-pasting) (Workflow Automation)
+- [How to Build an AI Assistant That Answers Questions About Your Business](https://www.mivizhub.online/blog/how-to-build-an-ai-assistant-that-answers-questions-about-your-business) (AI Workforce)
+- [Zapier vs Make vs Custom AI Automation: Which Should a Business Choose?](https://www.mivizhub.online/blog/zapier-vs-make-vs-custom-ai-automation-which-should-you-choose) (Commercial Strategy & ROI)
+- [How to Calculate Time Saved and ROI From Business Automation](https://www.mivizhub.online/blog/how-to-calculate-time-saved-and-roi-from-business-automation) (Commercial Strategy & ROI)
+- [AI Virtual Assistant Use Cases for Busy Business Owners](https://www.mivizhub.online/blog/ai-virtual-assistant-use-cases-for-busy-business-owners) (AI Workforce)
+- [AI Automation Security Checklist for Small Businesses](https://www.mivizhub.online/blog/ai-automation-security-checklist-for-small-businesses) (Commercial Strategy & ROI)
+- [How to Get Your Small Business on the First Page of Google](https://www.mivizhub.online/blog/how-to-get-your-business-on-the-first-page-of-google) (Marketing & Growth)
+- [How to Optimize Your Google Business Profile to Get More Customers](https://www.mivizhub.online/blog/how-to-optimize-google-business-profile-to-get-more-customers) (Marketing & Growth)
+- [How to Get More Google Reviews for Your Small Business Ethically](https://www.mivizhub.online/blog/how-to-get-more-google-reviews-ethically) (Marketing & Growth)
+- [What Should a Small Business Website Include to Win More Customers?](https://www.mivizhub.online/blog/what-should-a-small-business-website-include-to-win-more-customers) (Marketing & Growth)
+- [Why Is Your Competitor Ranking Higher on Google Maps?](https://www.mivizhub.online/blog/why-is-your-competitor-ranking-higher-on-google-maps) (Marketing & Growth)
+- [How Often Should a Small Business Publish Blog Posts and Social Media Content?](https://www.mivizhub.online/blog/how-often-should-a-small-business-publish-blog-posts-and-social-media) (Marketing & Growth)
+- [Google Ads vs Google Maps SEO: Which Is Better for Local Businesses?](https://www.mivizhub.online/blog/google-ads-vs-google-maps-seo-which-is-better-for-local-businesses) (Marketing & Growth)
+- [How Much Should a Small Business Spend on Digital Marketing?](https://www.mivizhub.online/blog/how-much-should-a-small-business-spend-on-digital-marketing) (Commercial Strategy & ROI)
+- [How Local Service Businesses Can Get More Calls From Google](https://www.mivizhub.online/blog/how-local-service-businesses-can-get-more-calls-from-google) (Marketing & Growth)
+- [What Does a Digital Marketing Agency Do for a Small Business?](https://www.mivizhub.online/blog/what-does-a-digital-marketing-agency-do-for-a-small-business) (Marketing & Growth)
+- [How to Get Your Business Listed in Online Directories That Customers Trust](https://www.mivizhub.online/blog/how-to-get-your-business-listed-in-online-directories-that-customers-trust) (Marketing & Growth)
+- [Why Every Important Service Your Business Offers Needs Its Own Website Page](https://www.mivizhub.online/blog/why-every-important-service-needs-its-own-website-page) (Marketing & Growth)
+- [How a Slow Website Can Cost Your Business Customers](https://www.mivizhub.online/blog/how-a-slow-website-can-cost-your-business-customers) (Marketing & Growth)
+- [How to Write a Business Description That Turns Visitors Into Enquiries](https://www.mivizhub.online/blog/how-to-write-a-business-description-that-turns-visitors-into-enquiries) (Marketing & Growth)
+- [How to Use Customer Case Studies to Win More Business](https://www.mivizhub.online/blog/how-to-use-customer-case-studies-to-win-more-business) (Commercial Strategy & ROI)
+- [Website Visitors, Leads and Sales: Which Marketing Metrics Actually Matter?](https://www.mivizhub.online/blog/website-visitors-leads-and-sales-which-marketing-metrics-actually-matter) (Commercial Strategy & ROI)
+- [In-House Marketing vs Hiring a Digital Marketing Agency](https://www.mivizhub.online/blog/in-house-marketing-vs-hiring-a-digital-marketing-agency) (Commercial Strategy & ROI)
+- [How to Attract Customers From Nearby Cities Without Creating Spammy Location Pages](https://www.mivizhub.online/blog/how-to-attract-customers-from-nearby-cities-without-spammy-location-pages) (Marketing & Growth)
+- [What Should a Monthly Digital Marketing Report Include?](https://www.mivizhub.online/blog/what-should-a-monthly-digital-marketing-report-include) (Commercial Strategy & ROI)
+- [How to Choose a Digital Marketing Package for Your Small Business](https://www.mivizhub.online/blog/how-to-choose-a-digital-marketing-package-for-your-small-business) (Commercial Strategy & ROI)

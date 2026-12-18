@@ -62,7 +62,11 @@ export default function SEOHead({
       canonicalLink.setAttribute('href', canonicalUrl);
     }
 
-    // 6. JSON-LD Structured Data
+    // 6. JSON-LD Structured Data (replace any pre-rendered JSON-LD to avoid duplicate schemas)
+    document
+      .querySelectorAll('head script[type="application/ld+json"]')
+      .forEach((el) => el.remove());
+
     const SCRIPT_ID = 'seo-dynamic-json-ld';
     let scriptTag = document.getElementById(SCRIPT_ID);
     if (scriptTag) {

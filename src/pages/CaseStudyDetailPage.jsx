@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { useParams, Link, useNavigate } from 'react-router-dom';
+import { useParams, Link, useNavigate, Navigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { 
   Building2, MapPin, CheckCircle2, ArrowRight, ArrowLeft, 
@@ -131,11 +131,10 @@ export default function CaseStudyDetailPage({ onOpenBooking }) {
     window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
   }, [slug]);
 
-  const study = CASE_STUDIES.find((s) => s.slug === slug || s.legacySlug === slug);
+  const study = CASE_STUDIES.find((s) => s.slug === slug || s.legacySlug === slug || s.id === slug);
 
   if (!study) {
-    navigate('/casestudy', { replace: true });
-    return null;
+    return <Navigate to="/casestudy" replace />;
   }
 
   // Schema.org JSON-LD Rich Snippet Data (Article, Breadcrumbs, FAQs, Reviews)

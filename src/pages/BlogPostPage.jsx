@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { useParams, Link, useNavigate } from 'react-router-dom';
+import { useParams, Link, useNavigate, Navigate } from 'react-router-dom';
 import { 
   ArrowLeft, Clock, Calendar, Share2, CheckCircle2, ChevronRight, 
   HelpCircle, User, ArrowRight, Check, Sparkles, BookOpen, PhoneCall
@@ -22,8 +22,7 @@ export default function BlogPostPage({ onOpenBooking }) {
   const post = BLOG_POSTS.find((p) => p.slug === slug);
 
   if (!post) {
-    navigate('/blog', { replace: true });
-    return null;
+    return <Navigate to="/blog" replace />;
   }
 
   const handleShare = () => {
